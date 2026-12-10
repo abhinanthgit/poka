@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FixNest | AC, Plumber, Electrician &amp; Tutors at Home</title>
+  <meta name="description" content="Book verified AC repair, plumber, electrician and home tutors in Malappuram. Upfront pricing, pay after the job.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ===== HEADER ===== -->
+<header class="site-header">
+  <div class="container nav">
+    <a href="#home" class="logo">🛠️ Fix<span>Nest</span></a>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">☰</button>
+    <nav id="menu" class="menu">
+      <a href="#services">Services</a>
+      <a href="#how">How it works</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#faq">FAQ</a>
+      <a href="#join">Join as Pro</a>
+      <a href="#contact">Contact</a>
+      <a href="#book" class="btn btn-small">Book Now</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ===== HERO ===== -->
+<section id="home" class="hero">
+  <div class="container hero-inner">
+    <div class="hero-text">
+      <p class="pill">Serving Malappuram &amp; nearby areas</p>
+      <h1>Trusted home services, <br>at your doorstep.</h1>
+      <p class="tagline">AC repair, plumbers, electricians and home tutors. Verified professionals, upfront prices, pay only after the job is done.</p>
+      <div class="hero-actions">
+        <a href="#book" class="btn">Book Now</a>
+        <a href="#services" class="btn btn-outline">See Services</a>
+      </div>
+      <ul class="badges">
+        <li>✅ Verified professionals</li>
+        <li>💰 Upfront pricing</li>
+        <li>🔁 7-day revisit guarantee</li>
+      </ul>
+    </div>
+    <div class="hero-card">
+      <h3>Quick booking</h3>
+      <p>Takes less than a minute.</p>
+      <a href="#book" class="btn btn-block">Start Booking</a>
+      <p class="small">Or WhatsApp us: <a id="heroWa" href="#" target="_blank" rel="noopener">Chat now</a></p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SERVICES ===== -->
+<section id="services" class="section">
+  <div class="container">
+    <h2>Our Services</h2>
+    <p class="sub">Clear starting prices. Final price is confirmed before work begins.</p>
+    <div class="grid">
+      <article class="card">
+        <div class="icon">❄️</div>
+        <h3>AC Repair &amp; Service</h3>
+        <ul>
+          <li>Split / window AC servicing</li>
+          <li>Gas refilling &amp; leak repair</li>
+          <li>Installation &amp; uninstallation</li>
+        </ul>
+        <p class="price">From <strong>₹499</strong></p>
+        <button class="btn btn-block book-service" data-service="AC Repair">Book this service</button>
+      </article>
+      <article class="card">
+        <div class="icon">🚰</div>
+        <h3>Plumber</h3>
+        <ul>
+          <li>Leak and tap repairs</li>
+          <li>Pipe, motor and tank fittings</li>
+          <li>Bathroom fixture installation</li>
+        </ul>
+        <p class="price">From <strong>₹299</strong></p>
+        <button class="btn btn-block book-service" data-service="Plumber">Book this service</button>
+      </article>
+      <article class="card">
+        <div class="icon">💡</div>
+        <h3>Electrician</h3>
+        <ul>
+          <li>Wiring, switches and sockets</li>
+          <li>Fan, light and inverter fitting</li>
+          <li>Fault finding and MCB repair</li>
+        </ul>
+        <p class="price">From <strong>₹249</strong></p>
+        <button class="btn btn-block book-service" data-service="Electrician">Book this service</button>
+      </article>
+      <article class="card">
+        <div class="icon">📚</div>
+        <h3>Home Tutors</h3>
+        <ul>
+          <li>School subjects, Class 1 to 12</li>
+          <li>Spoken English, Maths, Science</li>
+          <li>Free trial class</li>
+        </ul>
+        <p class="price">From <strong>₹300</strong> / hour</p>
+        <button class="btn btn-block book-service" data-service="Home Tutor">Book this service</button>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== HOW IT WORKS ===== -->
+<section id="how" class="section alt">
+  <div class="container">
+    <h2>How it works</h2>
+    <div class="steps">
+      <div class="step"><span>1</span><h3>Choose service</h3><p>Pick what you need.</p></div>
+      <div class="step"><span>2</span><h3>Book online</h3><p>Fill the short form.</p></div>
+      <div class="step"><span>3</span><h3>Professional arrives</h3><p>A verified expert visits you.</p></div>
+      <div class="step"><span>4</span><h3>Pay after the job</h3><p>Cash or UPI once you are happy.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== BOOKING FORM ===== -->
+<section id="book" class="section">
+  <div class="container narrow">
+    <h2>Book a Service</h2>
+    <p class="sub">We will confirm by phone or WhatsApp shortly.</p>
+    <form id="bookingForm" class="form" novalidate>
+      <div class="row">
+        <label>Full name *
+          <input type="text" name="name" required autocomplete="name">
+          <small class="err"></small>
+        </label>
+        <label>Phone number *
+          <input type="tel" name="phone" inputmode="numeric" maxlength="10" placeholder="10-digit mobile" required autocomplete="tel">
+          <small class="err"></small>
+        </label>
+      </div>
+      <div class="row">
+        <label>Area / Pincode *
+          <input type="text" name="area" placeholder="e.g. Kottakkal, 676503" required>
+          <small class="err"></small>
+        </label>
+        <label>Service *
+          <select name="service" id="serviceSelect" required>
+            <option value="">Select a service</option>
+            <option>AC Repair</option>
+            <option>Plumber</option>
+            <option>Electrician</option>
+            <option>Home Tutor</option>
+          </select>
+          <small class="err"></small>
+        </label>
+      </div>
+      <label>Full address *
+        <textarea name="address" rows="2" required></textarea>
+        <small class="err"></small>
+      </label>
+      <div class="row">
+        <label>Preferred date *
+          <input type="date" name="date" id="dateInput" required>
+          <small class="err"></small>
+        </label>
+        <label>Time slot *
+          <select name="slot" required>
+            <option value="">Select a slot</option>
+            <option>Morning (9am - 12pm)</option>
+            <option>Afternoon (12pm - 4pm)</option>
+            <option>Evening (4pm - 7pm)</option>
+          </select>
+          <small class="err"></small>
+        </label>
+      </div>
+      <label>Describe the problem *
+        <textarea name="problem" rows="3" placeholder="e.g. AC not cooling, water dripping from indoor unit" required></textarea>
+        <small class="err"></small>
+      </label>
+      <div class="row">
+        <label>Photo (optional)
+          <input type="file" name="photo" accept="image/*">
+        </label>
+        <label>Preferred payment
+          <select name="payment">
+            <option>Cash</option>
+            <option>UPI</option>
+          </select>
+        </label>
+      </div>
+      <button type="submit" class="btn btn-block">Confirm Booking</button>
+    </form>
+    <div id="bookingSuccess" class="success" hidden>
+      <h3>🎉 Booking received!</h3>
+      <p>Your reference number: <strong id="refNo"></strong></p>
+      <p>We will call or WhatsApp you shortly to confirm the professional and price. A WhatsApp window with your details should have opened; please send it to speed things up.</p>
+      <button class="btn" id="newBooking">Make another booking</button>
+    </div>
+  </div>
+</section>
+
+<!-- ===== REVIEWS ===== -->
+<section id="reviews" class="section alt">
+  <div class="container">
+    <h2>What customers say</h2>
+    <p class="sub">Sample reviews. Replace with real ones as you collect them.</p>
+    <div class="grid three">
+      <blockquote class="card"><p>"AC technician came on time and fixed the cooling issue in one visit. Fair price."</p><footer>⭐⭐⭐⭐⭐ Anjali, Malappuram</footer></blockquote>
+      <blockquote class="card"><p>"Plumber was polite and told the price before starting. Very clean work."</p><footer>⭐⭐⭐⭐⭐ Rashid, Kottakkal</footer></blockquote>
+      <blockquote class="card"><p>"Found a maths tutor for my son. The trial class was a big help."</p><footer>⭐⭐⭐⭐ Sreeja, Perinthalmanna</footer></blockquote>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FAQ ===== -->
+<section id="faq" class="section">
+  <div class="container narrow">
+    <h2>Frequently asked questions</h2>
+    <details><summary>When do I pay?</summary><p>After the job is completed and you are satisfied. Cash or UPI to the professional.</p></details>
+    <details><summary>Are the professionals verified?</summary><p>Yes. We check ID proof, experience and references before listing anyone.</p></details>
+    <details><summary>What if the problem comes back?</summary><p>Contact us within 7 days and we will arrange a free revisit.</p></details>
+    <details><summary>How is the price decided?</summary><p>You see starting prices here. The professional confirms the final price before starting work.</p></details>
+    <details><summary>Can I cancel?</summary><p>Yes. Please inform us at least 2 hours before the slot.</p></details>
+  </div>
+</section>
+
+<!-- ===== JOIN AS PROFESSIONAL ===== -->
+<section id="join" class="section alt">
+  <div class="container narrow">
+    <h2>Join as a Professional</h2>
+    <p class="sub">Get steady jobs near you. No advertising cost. Pay a small commission only when you earn.</p>
+    <form id="joinForm" class="form" novalidate>
+      <div class="row">
+        <label>Full name *
+          <input type="text" name="name" required>
+          <small class="err"></small>
+        </label>
+        <label>Phone number *
+          <input type="tel" name="phone" inputmode="numeric" maxlength="10" required>
+          <small class="err"></small>
+        </label>
+      </div>
+      <div class="row">
+        <label>Skill *
+          <select name="skill" required>
+            <option value="">Select skill</option>
+            <option>AC Technician</option>
+            <option>Plumber</option>
+            <option>Electrician</option>
+            <option>Tutor</option>
+          </select>
+          <small class="err"></small>
+        </label>
+        <label>Years of experience *
+          <input type="number" name="experience" min="0" max="60" required>
+          <small class="err"></small>
+        </label>
+      </div>
+      <label>Service area *
+        <input type="text" name="area" placeholder="Areas you can travel to" required>
+        <small class="err"></small>
+      </label>
+      <label>ID proof (Aadhaar / other)
+        <input type="file" name="idproof" accept="image/*,.pdf">
+      </label>
+      <label>Short intro
+        <textarea name="intro" rows="3"></textarea>
+      </label>
+      <label class="check">
+        <input type="checkbox" name="agree" required>
+        <span>I agree to pay the platform commission on jobs received and to follow honest pricing and polite conduct.</span>
+      </label>
+      <small class="err" id="agreeErr"></small>
+      <button type="submit" class="btn btn-block">Submit Application</button>
+    </form>
+    <div id="joinSuccess" class="success" hidden>
+      <h3>✅ Application received</h3>
+      <p>Thank you! We will call you for verification soon.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section id="contact" class="section">
+  <div class="container narrow center">
+    <h2>Contact us</h2>
+    <p>📞 <a id="phoneLink" href="#">+91 98765 43210</a></p>
+    <p>💬 <a id="contactWa" href="#" target="_blank" rel="noopener">WhatsApp us</a></p>
+    <p>🕒 Open every day, 8am to 8pm</p>
+    <p>📍 Service area: Malappuram, Kottakkal, Perinthalmanna, Manjeri and nearby</p>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+  <div class="container foot">
+    <div><strong>🛠️ FixNest</strong><p>Trusted home services in Malappuram.</p></div>
+    <div><a href="#services">Services</a><a href="#book">Book Now</a><a href="#join">Join as Pro</a><a href="#faq">FAQ</a></div>
+    <div><p>📞 <span id="footPhone">+91 98765 43210</span></p><p>© <span id="year"></span> FixNest</p></div>
+  </div>
+</footer>
+
+<a id="waFloat" class="wa-float" href="#" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">💬</a>
+
+<script src="script.js"></script>
+</body>
+</html>
